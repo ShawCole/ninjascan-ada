@@ -1,16 +1,16 @@
 {
     "meta": {
-        "title": "NinjaScan - EAA Compliance Solution",
-        "description": "Ensure your website complies with the European Accessibility Act"
+        "title": "NinjaScan - ADA Website Accessibility",
+        "description": "Make your website accessible under the ADA with WCAG 2.1 AA auditing, fixes, and guidance"
     },
     "banner": {
-        "warning": "🚨 Most websites don't comply with the new EU law"
+        "warning": "🚨 Most websites aren’t accessible under the ADA — fix issues before they become claims"
     },
     "hero": {
-        "title": "You could be fined up to €100,000 if you're not compliant",
-        "subtitle": "In the UK, companies with more than 10 employees and an annual turnover above €2 million are subject to these penalties under the European Accessibility Act.",
+        "title": "ADA non‑compliance can trigger DOJ penalties and lawsuits",
+        "subtitle": "For businesses open to the public (ADA Title III), the DOJ can seek civil penalties up to $75,000 for a first violation and $150,000 for subsequent violations, along with attorneys’ fees and injunctive relief. Thousands of website cases are filed every year.",
         "cta": "🔎 Check My Site",
-        "disclaimer": "No payment required to check your compliance",
+        "disclaimer": "No payment required to check your accessibility",
         "countdown": {
             "title": "Time remaining until deadline:",
             "units": {
@@ -25,35 +25,35 @@
         "title": "The Cost of Inaction",
         "cards": {
             "fines": {
-                "title": "Substantial Fines",
-                "description": "Non-compliance can result in fines of up to €100,000 per violation"
+                "title": "Civil Penalties",
+                "description": "DOJ can seek up to $75,000 for a first violation and $150,000 for subsequent violations"
             },
             "shutdown": {
                 "title": "Website Shutdown",
-                "description": "Regulators may order your website taken offline until compliance is achieved"
+                "description": "Courts can order injunctive relief, requiring immediate accessibility fixes"
             },
             "revenue": {
                 "title": "Lost Revenue",
-                "description": "Non-compliant products or services can be banned from the market"
+                "description": "Inaccessibility blocks customers and damages SEO, conversion, and brand trust"
             },
             "legal": {
                 "title": "Legal Costs",
-                "description": "Defending against regulatory action is expensive and time-consuming"
+                "description": "Demand letters and lawsuits drive up legal spend and distraction for your team"
             }
         }
     },
     "urgency": {
-        "title": "Only {{days}} Days Left Until the {{deadline}} Deadline",
-        "description": "Most companies will not be ready. Over 95% of websites currently fail the EAA audit—don't risk waiting until you're in the crosshairs.",
-        "cta": "🚨 Avoid Risks Now",
+        "title": "ADA enforcement and lawsuits are active now — don’t wait until you’re a target",
+        "description": "Most websites have critical accessibility barriers. Proactive fixes reduce legal risk and open your site to more customers.",
+        "cta": "🚨 Reduce My Risk Now",
         "ctaFix": "Fix My Site"
     },
     "solution": {
-        "title": "Meet Eco Web Ninja: Effortless, Affordable 100% Compliance",
+        "title": "Meet Eco Web Ninja: Fast, Affordable ADA Accessibility",
         "features": {
             "audit": {
-                "title": "Full EAA & WCAG 2.1 AA Audit",
-                "description": "Checks your website against every major guideline."
+                "title": "Full ADA & WCAG 2.1 AA Audit",
+                "description": "Comprehensive testing against WCAG 2.1 AA, with guidance for WCAG 2.2 where it helps."
             },
             "fixes": {
                 "title": "Instant Automated Fixes",
@@ -65,7 +65,7 @@
             },
             "affordable": {
                 "title": "Affordable",
-                "description": "Starting at just €49/month—much less than hiring a consultant or defending against a lawsuit."
+                "description": "Starting at just $49/month—far less than a lawsuit or a custom audit."
             },
             "roi": {
                 "title": "It Pays For Itself",
@@ -80,27 +80,27 @@
         "ctaCompliant": "Get Compliant"
     },
     "timeline": {
-        "title": "NinjaScan Gets You Compliant in a Fraction of the Time",
-        "subtitle": "Without NinjaScan, you're facing months of delays — and serious legal risks.",
+        "title": "Get Accessible in Weeks, Not Months",
+        "subtitle": "Without a plan, you face delays and escalating legal risk. We streamline the work.",
         "steps": {
             "audit": {
                 "title": "Audit",
-                "description": "2-3 months of comprehensive review"
+                "description": "Automated + manual testing against WCAG 2.1 AA"
             },
             "remediation": {
                 "title": "Remediation",
-                "description": "4-6 months of technical fixes"
+                "description": "Prioritized fixes with code samples and fast wins"
             },
             "testing": {
                 "title": "Testing",
-                "description": "2-3 months of implementation"
+                "description": "Re-test with assistive tech and keyboard-only checks"
             },
             "documentation": {
                 "title": "Documentation",
-                "description": "1-2 months of policy development"
+                "description": "Accessibility Statement and ongoing monitoring"
             }
         },
-        "conclusion": "Start now to avoid delays, last-minute stress, and costly non-compliance."
+        "conclusion": "Start now to avoid last-minute stress and costly non-compliance."
     },
     "pricing": {
         "title": "Transparent pricing. No surprises.",
@@ -146,7 +146,7 @@
             "report": "✓ A detailed technical Accessibility Report",
             "widget": "✓ Integrable accessibility widget",
             "generator": "✓ Accessibility Statement generator",
-            "compliance": "✓ Full compliance with all legal accessibility standards",
+            "compliance": "✓ Conforms to WCAG 2.1 AA to support ADA compliance",
             "eco": "✓ Eco Scanner reduces your carbon footprint"
         }
     },
@@ -155,7 +155,7 @@
         "questions": {
             "ignore": {
                 "question": "Q: What happens if I ignore this?",
-                "answer": "A: You risk major fines, legal trouble, and your website being taken offline."
+                "answer": "A: You risk DOJ penalties, demand letters, lawsuits, and court-ordered fixes."
             },
             "howItWorks": {
                 "question": "Q: How does Eco Web Ninja work?",
@@ -163,19 +163,19 @@
             },
             "compliance": {
                 "question": "Q: How do I know if I'm compliant?",
-                "answer": "A: Run a free scan—get a clear, instant compliance report, and see your risk level."
+                "answer": "A: We test against WCAG 2.1 AA—the standard used by DOJ for public entities and widely relied on for ADA Title III."
             }
         }
     },
     "closingCta": {
-        "title": "Don't Wait Until It's Too Late",
-        "description": "Check Your Website for Free and Get Compliant Before the Deadline.",
+        "title": "Don’t wait for a demand letter",
+        "description": "Check your website for free and fix ADA risks fast.",
         "cta": "Start Free Scan"
     },
     "accessibilityModal": {
         "title": "Get Your Free Accessibility Report Now!",
         "why": "Why NinjaSCAN.ai?",
-        "description": "We scan more thoroughly than any other tool we know of – we analyze <strong>structure</strong>, <strong>usability</strong>, <strong>contrast</strong>, and <strong>interaction</strong>.<br><br>Our reports cover both <strong>WCAG 2.2, BFSG</strong> as well as the <strong>EN 301 549</strong> standard of the EU Accessibility Directive (EAA) — ensuring full legal compliance.",
+        "description": "We scan thoroughly — analyzing <strong>structure</strong>, <strong>usability</strong>, <strong>contrast</strong>, and <strong>interaction</strong>.<br><br>Our reports focus on <strong>WCAG 2.1 AA</strong> (with guidance for 2.2) to support ADA Title III compliance efforts.",
         "name": "Name",
         "email": "Email",
         "advisor": "Advisor",

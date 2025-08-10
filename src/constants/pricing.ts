@@ -32,7 +32,7 @@ export const PRICING = {
 } as const;
 
 export const formatPrice = (amount: number): string => {
-    return `€${amount}`;
+    return `$${amount}`;
 };
 
 export const getPrice = (plan: keyof typeof PRICING, isYearly: boolean, isMock: boolean = false): string => {

@@ -4,7 +4,6 @@ import { ConsequenceCard } from "@/components/ConsequenceCard";
 import { CountdownTimer } from "@/components/CountdownTimer";
 import { TriangleAlert, Timer, Users, Info, Clock, CheckCircle, Search, CircleCheckBig } from "lucide-react";
 import { ThemeToggle } from "@/components/ThemeToggle";
-import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { PricingToggle } from "@/components/PricingToggle";
 import { calculateTimeUntilDeadline, DEADLINE_DATE } from "@/utils/dateUtils";
 import { useTranslation } from "react-i18next";
@@ -13,17 +12,9 @@ import { getPrice } from "@/constants/pricing";
 
 const Index = () => {
   const timeUntilDeadline = calculateTimeUntilDeadline();
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const [isYearly, setIsYearly] = useState(true);
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const isGerman = i18n.language === 'de';
-
-  // Force yearly pricing for German language
-  useEffect(() => {
-    if (isGerman) {
-      setIsYearly(true);
-    }
-  }, [isGerman]);
 
   const renderPricing = (plan: 'pro' | 'proPlus' | 'ultimate') => {
     const actualPrice = getPrice(plan, isYearly);
@@ -73,12 +64,7 @@ const Index = () => {
         </div>
         <p className="mt-3 text-sm text-gray-700 dark:text-gray-400">{t('hero.disclaimer')}</p>
 
-        <div className="mt-16">
-          <div className="flex flex-col items-center justify-center space-y-4">
-            <h3 className="text-lg sm:text-xl md:text-2xl font-semibold text-gray-900 dark:text-white">{t('hero.countdown.title')}</h3>
-            <CountdownTimer />
-          </div>
-        </div>
+        {/* Countdown removed per ADA-focused version */}
       </div>
     </section>
 
@@ -117,7 +103,7 @@ const Index = () => {
     <section className="py-12 px-4 bg-gradient-to-br from-red-50 to-orange-50 dark:from-red-950/30 dark:to-orange-950/30">
       <div className="max-w-6xl mx-auto text-center">
         <h2 className="text-3xl md:text-4xl font-playfair mb-8 text-gray-900 dark:text-white">
-          {t('urgency.title', { days: timeUntilDeadline.days, deadline: 'June 28th' })}
+          {t('urgency.title')}
         </h2>
         <p className="text-xl mb-8 text-gray-800 dark:text-gray-200 max-w-3xl mx-auto font-medium">
           {t('urgency.description')}
@@ -398,7 +384,6 @@ const Index = () => {
     </section>
 
     <div className="hidden"><ThemeToggle /></div>
-    <LanguageSwitcher />
 
     {/* Accessibility Modal */}
     <AccessibilityModal isOpen={isModalOpen} onClose={closeModal} />
@@ -429,7 +414,6 @@ const Index = () => {
             <li><a href="/AccessibilityStatement.html" aria-label="Go to the Accessibility Statement" className="underline hover:text-white focus:!text-white focus:outline-none focus:ring-2 focus:ring-[#624BFF] focus:ring-offset-2 transition-colors whitespace-nowrap">Accessibility Statement</a></li>
             <li><a href="/support.html" aria-label="Go to Support" className="underline hover:text-white focus:!text-white focus:outline-none focus:ring-2 focus:ring-[#624BFF] focus:ring-offset-2 transition-colors whitespace-nowrap">Support</a></li>
             <li><a href="/privacy-policy.html" aria-label="View Privacy Policy" className="underline hover:text-white focus:!text-white focus:outline-none focus:ring-2 focus:ring-[#624BFF] focus:ring-offset-2 transition-colors whitespace-nowrap">Privacy Policy</a></li>
-            <li><a href="/gdpr-privacy-policy.html" aria-label="View GDPR Privacy Policy" className="underline hover:text-white focus:!text-white focus:outline-none focus:ring-2 focus:ring-[#624BFF] focus:ring-offset-2 transition-colors whitespace-nowrap">GDPR Privacy Policy</a></li>
             <li><a href="/refund.html" aria-label="View Refund Policy" className="underline hover:text-white focus:!text-white focus:outline-none focus:ring-2 focus:ring-[#624BFF] focus:ring-offset-2 transition-colors whitespace-nowrap">Refund Policy</a></li>
             <li><a href="/terms.html" aria-label="View Terms of Service" className="underline hover:text-white focus:!text-white focus:outline-none focus:ring-2 focus:ring-[#624BFF] focus:ring-offset-2 transition-colors whitespace-nowrap">Terms of Service</a></li>
             <li><a href="/cookie-policy.html" aria-label="View Cookie Policy" className="underline hover:text-white focus:!text-white focus:outline-none focus:ring-2 focus:ring-[#624BFF] focus:ring-offset-2 transition-colors whitespace-nowrap">Cookie Policy</a></li>
